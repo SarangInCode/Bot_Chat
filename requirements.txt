@@ -1,0 +1,29 @@
+streamlit #is used to build a web UI for your python App.
+# create buttons , textboxes,chatinputs, etc. 
+
+langchain
+
+# langchainn is framework for our application
+# uses - 1.LLMs ,documents embedding, prompts, chains
+
+langchain-community
+
+# we are using community for extra integration maintained by this library 
+# for eg- ollama connector, document loaders ,huggingFace embeddings.
+
+langchain-core
+# core building blocks of langchain
+# 1.runnables
+# 2.output parsers
+# 3.prompts templates
+
+ollama
+# runs local LLMs on your machine
+
+# Actual working - langchan talks to ollama --> ollama talks to the model;
+
+# streamlot-->ui
+# langchain-->logic
+# langchain-community-->integration
+# langchain-core-->internal engine
+# ollama-->local llm runner
